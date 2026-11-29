@@ -1,6 +1,6 @@
 # WDA MultiPlay
 
-**Atualização 1.6.58:** tela cheia com chat lateral; fechar pelo **X** amplia o vídeo para toda a tela. Configurações e Encerrar aplicativo recebem visual **Glass**. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.58).
+**Atualização 1.6.59:** o botão de tela cheia do YouTube solicita a tela cheia nativa e força a horizontal mesmo com a rotação bloqueada. Chat aberto fica na lateral; **X** amplia o vídeo mantendo a tela cheia. Visual Glass preservado. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.59).
 
 Canal oficial de downloads e atualizações do WDA MultiPlay para Android.
 

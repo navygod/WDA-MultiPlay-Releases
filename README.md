@@ -1,6 +1,6 @@
 # WDA MultiPlay
 
-**Atualização 1.6.57:** **Chat ao vivo** fica junto às informações da transmissão, antes dos vídeos recomendados. Ao abrir, o painel fica junto à live; **X** ou **Voltar** fecha e restaura as recomendações. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.57).
+**Atualização 1.6.58:** tela cheia com chat lateral; fechar pelo **X** amplia o vídeo para toda a tela. Configurações e Encerrar aplicativo recebem visual **Glass**. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.58).
 
 Canal oficial de downloads e atualizações do WDA MultiPlay para Android.
 

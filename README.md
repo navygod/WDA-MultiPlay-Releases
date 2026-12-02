@@ -1,6 +1,6 @@
 # WDA MultiPlay
 
-**Atualização 1.6.62:** controles voltam a se ocultar durante a reprodução em tela cheia. A engrenagem abre configurações e resoluções sobre o vídeo, mantendo a horizontal, em vídeos e lives. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.62).
+**Atualização 1.6.63:** WDA Insights mostra seus hábitos de escuta locais. WDA Retrospectiva reúne destaques diários, semanais, mensais e anuais, com playlist automática e cards compartilháveis. Os dados vêm do modo Somente áudio; artistas e gêneros dependem dos metadados disponíveis. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.63).
 
 Canal oficial de downloads e atualizações do WDA MultiPlay para Android.
 

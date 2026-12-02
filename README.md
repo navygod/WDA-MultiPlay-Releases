@@ -1,6 +1,6 @@
 # WDA MultiPlay
 
-**Atualização 1.6.61:** menu de qualidade e resoluções acessíveis com o chat aberto, sem recarregar a conversa. **X** com símbolo e contorno menores e espaço preservado para o controle de tela cheia. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.61).
+**Atualização 1.6.62:** controles voltam a se ocultar durante a reprodução em tela cheia. A engrenagem abre configurações e resoluções sobre o vídeo, mantendo a horizontal, em vídeos e lives. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.62).
 
 Canal oficial de downloads e atualizações do WDA MultiPlay para Android.
 

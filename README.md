@@ -1,6 +1,6 @@
 # WDA MultiPlay
 
-**Atualização 1.6.63:** WDA Insights mostra seus hábitos de escuta locais. WDA Retrospectiva reúne destaques diários, semanais, mensais e anuais, com playlist automática e cards compartilháveis. Os dados vêm do modo Somente áudio; artistas e gêneros dependem dos metadados disponíveis. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.63).
+**Atualização 1.6.64:** seletor de qualidade para lives e vídeos, com resoluções acima de 1080p quando disponíveis, menu WDA Insights simplificado e cards da Retrospectiva com nomes, Top 10 artistas/músicas e prévia glass. Os rankings usam os registros locais do modo Somente áudio. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.64).
 
 Canal oficial de downloads e atualizações do WDA MultiPlay para Android.
 

@@ -1,6 +1,6 @@
 # WDA MultiPlay
 
-**Atualização 1.6.64:** seletor de qualidade para lives e vídeos, com resoluções acima de 1080p quando disponíveis, menu WDA Insights simplificado e cards da Retrospectiva com nomes, Top 10 artistas/músicas e prévia glass. Os rankings usam os registros locais do modo Somente áudio. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.64).
+**Atualização 1.6.65:** WDA Retrospectiva passa a incluir fotos públicas dos canais e capas das músicas nos cards de resumo, destaque e Top 10. As imagens usam cache privado no celular e podem ser desligadas. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.65).
 
 Canal oficial de downloads e atualizações do WDA MultiPlay para Android.
 

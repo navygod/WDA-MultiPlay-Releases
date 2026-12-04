@@ -1,6 +1,6 @@
 # WDA MultiPlay
 
-**Atualização 1.6.68:** A Biblioteca omite a frase do temporizador. Os cards de ranking mostram apenas “Top 10”. Os gráficos de dia e mês preservam as legendas e todos os períodos mostram o tempo ouvido por coluna. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.68).
+**Atualização 1.6.69:** A Retrospectiva oferece três imagens para compartilhar. O resumo mostra tempo ouvido, reproduções e músicas diferentes. Os nomes e as imagens ficam nos dois Top 10. [Notas da versão](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.69).
 
 Canal oficial de downloads e atualizações do WDA MultiPlay para Android.
 

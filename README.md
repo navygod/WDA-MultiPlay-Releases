@@ -1,6 +1,6 @@
 # WDA MultiPlay
 
-**Atualização 1.6.66:** WDA Retrospectiva passa a incluir fotos públicas dos canais e capas das músicas nos cards de resumo, destaque e Top 10. As imagens usam cache privado no celular e podem ser desligadas. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.66).
+**Atualização 1.6.67:** Os quatro cards da WDA Retrospectiva ficam logo abaixo do resumo e compartilham apenas a imagem. O gráfico semanal do WDA Insights mostra o tempo ouvido em cada dia. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.67).
 
 Canal oficial de downloads e atualizações do WDA MultiPlay para Android.
 

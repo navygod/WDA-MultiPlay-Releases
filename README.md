@@ -1,6 +1,6 @@
 # WDA MultiPlay
 
-**Atualização 1.6.67:** Os quatro cards da WDA Retrospectiva ficam logo abaixo do resumo e compartilham apenas a imagem. O gráfico semanal do WDA Insights mostra o tempo ouvido em cada dia. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.67).
+**Atualização 1.6.68:** A Biblioteca omite a frase do temporizador. Os cards de ranking mostram apenas “Top 10”. Os gráficos de dia e mês preservam as legendas e todos os períodos mostram o tempo ouvido por coluna. [Notas e limites](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.68).
 
 Canal oficial de downloads e atualizações do WDA MultiPlay para Android.
 

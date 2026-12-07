@@ -1,6 +1,6 @@
 # WDA MultiPlay
 
-**Atualização 1.6.69:** A Retrospectiva oferece três imagens para compartilhar. O resumo mostra tempo ouvido, reproduções e músicas diferentes. Os nomes e as imagens ficam nos dois Top 10. [Notas da versão](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.69).
+**Atualização 1.6.73** — Downloads com filtros e filas separadas para vídeos e músicas, controles mais compactos no player local e opções do temporizador em cartões. [Notas da versão](https://github.com/navygod/WDA-MultiPlay-Releases/releases/tag/v1.6.73).
 
 Canal oficial de downloads e atualizações do WDA MultiPlay para Android.
 
